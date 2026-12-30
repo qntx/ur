@@ -65,7 +65,7 @@
     "bench": "BENCH=1 vp test bench/decoder.bench.ts"
   },
   "dependencies": {
-    "@noble/hashes": "^2.5.0"
+    "@noble/hashes": "^2.5.1"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.6",
@@ -78,8 +78,8 @@
     "@qntx/tsconfig": "1.0.1",
     "@types/node": "26.6.12",
     "publint": "0.3.25",
-    "typescript": "7.0.2",
-    "vite-plus": "1.11.0"
+    "typescript": "7.1.2",
+    "vite-plus": "1.11.1"
   },
   "peerDependencies": {
     "@blockchaincommons/dcbor": "1.0.0-beta.5"
